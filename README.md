@@ -1,11 +1,10 @@
 # P01 — Simple 8-bit Processor with Assembler and Machine-Code Programs
 
-**Computer Architecture & Organization (COA) Lab Project — Group 02**
-National University of Sciences & Technology (NUST) — Balochistan Campus (NBC)
+**Computer Architecture & Organization (COA) Lab Project —
 
 **Members**
 
-- Muhammad Moez Ali (Group Leader)
+- Muhammad Moez Ali
 - Haseeb Ahmed
 
 A complete, working simulator for a simple accumulator-based 8-bit processor. Write assembly, assemble it to machine code, then step through every fetch–decode–execute cycle in an interactive Streamlit interface — with the final answer shown in plain language.
